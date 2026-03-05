@@ -1,0 +1,16 @@
+.next-page {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #22e422;
+  border-radius: 5px;
+}
+.next-page h1 {
+  color: #0f0f0f;
+  margin-bottom: 10px;
+}
+.next-page p {
+  font-size: 18px;
+}

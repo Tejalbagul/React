@@ -1,0 +1,28 @@
+import { useState } from "react";
+import palindrome from "./reverse";
+
+function reverse()
+{
+    const [num,setnum]=useState();
+    const [rev,setrev]=useState();
+
+    const Reverse=()=>{
+        let n=parseInt
+        let r=0
+        while(n>0)
+        {
+            let rem=n%10
+            r=r*10+rem
+            n=parseInt(n/10)
+        }
+        setrev(r)
+    }
+    return(
+        <>
+        Enter  the Number:<input type="text" value={num} onChange={(e)=>setnum (e.target.value)}></input>
+<button type="submit" onClick={Reverse}>REVERSE</button>
+<h1>Reverse={rev}</h1>
+        </>
+    )
+}
+export default palindrome;
